@@ -123,3 +123,58 @@ VALUES
 
 
 select * from staff;
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1>
+    <?= 'Engine Specifications'; ?>
+</h1>
+<p>
+    <?='The Mercedes-Benz GLE 53 AMG is powered by a 3.0-liter inline-six turbocharged engine with EQ Boost technology, delivering 429 horsepower and 384 lb-ft of torque. It features a 48-volt mild-hybrid system that provides additional power and improves fuel efficiency.'; ?>
+</p>
+<h1>
+    <?='Interior and exterior features'; ?>
+</h1>
+<p>
+    <?= 'The GLE 53 AMG boasts a luxurious interior with high-quality materials, advanced infotainment system, and spacious seating. The exterior features a sporty design with AMG-specific styling elements, LED headlights, and large alloy wheels from 20 inch to 21 inch tyres with Apple carplay Ultra and Android auto.'; ?>
+</p>
+<h1>
+    <?= 'Safety features'; ?>
+</h1>
+<p>
+    <?='The vehicle is equipped with a range of safety features including adaptive cruise control, lane-keeping assist, blind-spot monitoring, automatic emergency braking, and a comprehensive airbag system to ensure the safety of its occupants.'; ?>
+</p>
+<h1>
+    <?='Running costs and warranty'; ?>
+</h1>
+<p>
+    <?= 'The GLE 53 AMG has moderate running costs, including fuel, insurance, and maintenance. Mercedes-Benz offers a standard warranty of 4 years or 50,000 miles, along with complimentary maintenance for the first year.'; ?>
+</p>
+<h1>
+    <?= 'Sound System and ambient lighting'; ?>
+</h1>
+<p>
+    <?= 'The GLE 53 AMG comes with a premium Burmester surround sound system, providing an immersive audio experience. It also features customizable ambient lighting with multiple color options to enhance the cabin atmosphere.'; ?>
+</p>
+
+
+
+
+
+
+
+
+
+</body>
+</html>
